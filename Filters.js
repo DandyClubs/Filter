@@ -484,6 +484,7 @@ ZEPE-
 チ○ポ脳
 SexLikeReal
 TmwVRnet
+3DSVR
 (?<![a-zA-Z])(VR|META)(?![a-zA-Z])
 (VR)(?=\\.)
 `
