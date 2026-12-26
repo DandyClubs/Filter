@@ -3,11 +3,10 @@ const RemoveContentText =
 ACZD
 AIAV
 AIPorn
-AI换脸-优
+AI换脸
 AI明星换脸
 AI破壞版
 AI破解
-AI换脸视频
 AI制作
 AI脱衣
 AI明星网红脱衣
